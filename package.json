@@ -4,7 +4,7 @@
   "description": "Esto es una página web acerca de libros",
   "type": "module",
   "scripts": {
-    "start": "node src/app.js"
+    "start": "node backend/src/app.js"
   },
   "author": "Angel Egido y Hector Main",
   "license": "GPL-2.0-only",
