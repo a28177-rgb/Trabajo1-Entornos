@@ -1,0 +1,16 @@
+CREATE TABLE libros (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        name TEXT,
+                        autor TEXT,
+                        argument TEXT,
+                        publication TEXT,
+                        category TEXT,
+                        format TEXT
+);
+
+INSERT INTO libros (name, autor, argument, publication, category, format) VALUES
+                                                                              ('Hansel y Gretel', 'Hermanos Grimm', 'Dos hermanos que son abandonados en el bosque por sus padres debido a la pobreza y logran vencer a una malvada bruja gracias a su ingenio.', '20/12/1812', 'Cuento popular alemán y cuento de hadas', 'Físico, Ebook, Audiolibro'),
+                                                                              ('Don Quijote de la Mancha', 'Miguel de Cervantes', 'La novela narra las aventuras de Alonso Quijano, un hidalgo pobre de La Mancha de unos cincuenta años que, de tanto leer novelas de caballería, pierde el juicio.', '16/01/1605', 'Novela (género narrativo)', 'Físico, Ebook, Audiolibro'),
+                                                                              ('Lazarillo de Tormes', 'Anónimo', 'Es una novela anónima española del Siglo de Oro que narra la vida de Lázaro, un joven de origen muy humilde que debe ingeniárselas para sobrevivir en una sociedad dura, hipócrita y hambrienta', '1554', 'Novela picaresca', 'Físico, Ebook, Audiolibro'),
+                                                                              ('Romeo y Julieta', 'William Shakespeare', 'El amor prohibido entre dos jóvenes de familias rivales en Verona que termina con la muerte de ambos y la reconciliación de sus clanes.', '1597', 'Tragedia', 'Físico, Ebook, Audiolibro'),
+                                                                              ('La Casa de Bernarda Alba', 'Federico García Lorca', 'El encierro y la represión que impone Bernarda a sus cinco hijas durante un riguroso luto de ocho años tras la muerte de su segundo esposo.', '08/03/1945', 'Drama', 'Físico, Ebook');
