@@ -20,9 +20,39 @@ const getLibro = async (req, res) => {
 const postLibro = async (req, res) => {
     const { name, autor, argument, publication, category, format } = req.body;
 
-    if (!name || !argument) {
+    if (!name) {
         return res.status(400).json({
-            error: 'El título (name) y el argumento son campos obligatorios'
+            error: 'El título (name) es un campo obligatorio'
+        });
+    }
+
+    if (!autor) {
+        return res.status(400).json({
+            error: 'El autor es un campo obligatorio'
+        });
+    }
+
+    if (!argument) {
+        return res.status(400).json({
+            error: 'El argumento es un campo obligatorio'
+        });
+    }
+
+    if (!publication) {
+        return res.status(400).json({
+            error: 'La fecha de publicacion es un campo obligatorio'
+        });
+    }
+
+    if (!category) {
+        return res.status(400).json({
+            error: 'La categoría es un campo obligatorio'
+        });
+    }
+
+    if (!format) {
+        return res.status(400).json({
+            error: 'El formato es un campo obligatorio'
         });
     }
 
