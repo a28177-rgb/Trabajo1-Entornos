@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Biblioteca</h1>
+    <input type="search" id="buscador" placeholder="Buscar por título, autor o categoría" aria-label="Buscar libros">
+</header>
+
+<main>
+    <section id="lista" aria-live="polite"></section>
+
+    <aside>
+        <form id="formulario">
+            <h2 id="titulo-form">Añadir libro</h2>
+
+            <label>Título
+                <input name="name" required>
+            </label>
+            <label>Autor
+                <input name="autor">
+            </label>
+            <label>Argumento
+                <textarea name="argument" rows="4" required></textarea>
+            </label>
+            <label>Publicación
+                <input name="publication" placeholder="1605 o 16/01/1605">
+            </label>
+            <label>Categoría
+                <input name="category">
+            </label>
+            <label>Formatos
+                <input name="format" placeholder="Físico, Ebook, Audiolibro">
+            </label>
+
+            <button type="submit" id="guardar">Añadir libro</button>
+            <button type="button" id="cancelar" class="secundario" hidden>Cancelar edición</button>
+        </form>
+    </aside>
+</main>
+
+<div id="aviso" role="status" hidden></div>
+<script src="main.js"></script>
+</body>
+</html>
