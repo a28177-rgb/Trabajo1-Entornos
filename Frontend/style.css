@@ -1,0 +1,85 @@
+body {
+    background-color: #dde5f0;
+    color: #14213d;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.libro {
+    background-color: white;
+    border-left: 10px solid #2b50aa;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.libro h3 {
+    margin: 0;
+}
+
+.autor {
+    color: gray;
+}
+
+.datos {
+    color: gray;
+    font-size: 14px;
+}
+
+.formatos {
+    padding: 0;
+    list-style: none;
+}
+
+.formatos li {
+    display: inline-block;
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 2px 10px;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #2b50aa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
