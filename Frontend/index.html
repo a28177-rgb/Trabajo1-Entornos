@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Biblioteca</h1>
+    <p>Catálogo de libros</p>
+</header>
+
+<main>
+
+    <section class="lista">
+
+        <article class="libro">
+            <div class="lomo"></div>
+            <div class="contenido">
+                <h3>Hansel y Gretel</h3>
+                <p class="autor">Hermanos Grimm</p>
+                <p class="datos">Cuento popular alemán y cuento de hadas · 20/12/1812</p>
+                <p class="argumento">Dos hermanos que son abandonados en el bosque por sus padres debido a la pobreza y logran vencer a una malvada bruja gracias a su ingenio.</p>
+                <ul class="formatos">
+                    <li>Físico</li>
+                    <li>Ebook</li>
+                    <li>Audiolibro</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="libro">
+            <div class="lomo"></div>
+            <div class="contenido">
+                <h3>Don Quijote de la Mancha</h3>
+                <p class="autor">Miguel de Cervantes</p>
+                <p class="datos">Novela (género narrativo) · 16/01/1605</p>
+                <p class="argumento">La novela narra las aventuras de Alonso Quijano, un hidalgo pobre de La Mancha de unos cincuenta años que, de tanto leer novelas de caballería, pierde el juicio.</p>
+                <ul class="formatos">
+                    <li>Físico</li>
+                    <li>Ebook</li>
+                    <li>Audiolibro</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="libro">
+            <div class="lomo"></div>
+            <div class="contenido">
+                <h3>Lazarillo de Tormes</h3>
+                <p class="autor">Anónimo</p>
+                <p class="datos">Novela picaresca · 1554</p>
+                <p class="argumento">Novela anónima española del Siglo de Oro que narra la vida de Lázaro, un joven de origen muy humilde que debe ingeniárselas para sobrevivir en una sociedad dura, hipócrita y hambrienta.</p>
+                <ul class="formatos">
+                    <li>Físico</li>
+                    <li>Ebook</li>
+                    <li>Audiolibro</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="libro">
+            <div class="lomo"></div>
+            <div class="contenido">
+                <h3>Romeo y Julieta</h3>
+                <p class="autor">William Shakespeare</p>
+                <p class="datos">Tragedia · 1597</p>
+                <p class="argumento">El amor prohibido entre dos jóvenes de familias rivales en Verona que termina con la muerte de ambos y la reconciliación de sus clanes.</p>
+                <ul class="formatos">
+                    <li>Físico</li>
+                    <li>Ebook</li>
+                    <li>Audiolibro</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="libro">
+            <div class="lomo"></div>
+            <div class="contenido">
+                <h3>La Casa de Bernarda Alba</h3>
+                <p class="autor">Federico García Lorca</p>
+                <p class="datos">Drama · 08/03/1945</p>
+                <p class="argumento">El encierro y la represión que impone Bernarda a sus cinco hijas durante un riguroso luto de ocho años tras la muerte de su segundo esposo.</p>
+                <ul class="formatos">
+                    <li>Físico</li>
+                    <li>Ebook</li>
+                </ul>
+            </div>
+        </article>
+
+    </section>
+
+    <aside>
+        <form>
+            <h2>Añadir libro</h2>
+
+            <label>Título
+                <input type="text" name="name">
+            </label>
+            <label>Autor
+                <input type="text" name="autor">
+            </label>
+            <label>Argumento
+                <textarea name="argument" rows="4"></textarea>
+            </label>
+            <label>Publicación
+                <input type="text" name="publication" placeholder="1605 o 16/01/1605">
+            </label>
+            <label>Categoría
+                <input type="text" name="category">
+            </label>
+            <label>Formatos
+                <input type="text" name="format" placeholder="Físico, Ebook, Audiolibro">
+            </label>
+
+            <button type="submit">Añadir libro</button>
+        </form>
+    </aside>
+
+</main>
+
+</body>
+</html>
