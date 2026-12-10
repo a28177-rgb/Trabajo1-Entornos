@@ -16,6 +16,7 @@ const registerLibro = async (name, autor, argument, publication, category, forma
         publication,
         category,
         format
+
     });
 };
 
