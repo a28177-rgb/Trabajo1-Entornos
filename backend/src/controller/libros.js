@@ -18,7 +18,7 @@ const getLibro = async (req, res) => {
 };
 
 const postLibro = async (req, res) => {
-    const { name, autor, argument, publication, category, format } = req.body;
+    const { name, autor, argument, publication, category, format, valoration } = req.body;
 
     if (!name) {
         return res.status(400).json({
@@ -56,7 +56,7 @@ const postLibro = async (req, res) => {
         });
     }
 
-    const result = await registerLibro(name, autor, argument, publication, category, format);
+    const result = await registerLibro(name, autor, argument, publication, category, format, valoration);
 
     return res.status(201).json({
         id: result[0],
@@ -65,12 +65,13 @@ const postLibro = async (req, res) => {
         argument,
         publication,
         category,
-        format
+        format,
+        valoration
     });
 };
 
 const putLibro = async (req, res) => {
-    const { name, autor, argument, publication, category, format } = req.body;
+    const { name, autor, argument, publication, category, format, valoration } = req.body;
     const id = req.params.id;
 
     const libro = await findLibro(id);
@@ -80,7 +81,7 @@ const putLibro = async (req, res) => {
         });
     }
 
-    await modifyLibro(id, name, autor, argument, publication, category, format);
+    await modifyLibro(id, name, autor, argument, publication, category, format, valoration);
 
     return res.status(200).json({
         id,
@@ -89,7 +90,8 @@ const putLibro = async (req, res) => {
         argument,
         publication,
         category,
-        format
+        format,
+        valoration
     });
 };
 
